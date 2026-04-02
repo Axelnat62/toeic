@@ -1,0 +1,14 @@
+0000000000000000000000000000000000000000 9abb745f0eede8c17e0aa7b6e5d33f9a793101cb safa EL-ALAMI <safaelalami971@gmail.com> 1737845789 +0000	branch: Created from refs/remotes/origin/main
+9abb745f0eede8c17e0aa7b6e5d33f9a793101cb 873e51182cf0d04f1c75a5e2999af5537e0aef95 safa EL-ALAMI <safaelalami971@gmail.com> 1737846420 +0000	commit (merge): Fusion réussie après résolution des conflits
+873e51182cf0d04f1c75a5e2999af5537e0aef95 b7b94c6d103fbf9f1e69e4e682ebe1cbe6ab4d85 safa EL-ALAMI <safaelalami971@gmail.com> 1738006352 +0000	commit: Your descriptive commit message
+b7b94c6d103fbf9f1e69e4e682ebe1cbe6ab4d85 8b0c0854cc0c9abfc42a67ed5c00e97cb460cc58 safa EL-ALAMI <safaelalami971@gmail.com> 1743435792 +0200	commit: latest change on login and register
+8b0c0854cc0c9abfc42a67ed5c00e97cb460cc58 9a1d19f4783968ebc00cd1848eb84e4efe7a8fc8 safa EL-ALAMI <safaelalami971@gmail.com> 1743436423 +0200	commit: Sauvegarde des modifications faites sur main
+9a1d19f4783968ebc00cd1848eb84e4efe7a8fc8 c431d9d111737dbb95793f990aaf3dae2fae9c35 safa EL-ALAMI <safaelalami971@gmail.com> 1743436682 +0200	commit: Sauvegarde avant pull
+c431d9d111737dbb95793f990aaf3dae2fae9c35 9a1d19f4783968ebc00cd1848eb84e4efe7a8fc8 safa EL-ALAMI <safaelalami971@gmail.com> 1743437033 +0200	reset: moving to HEAD@{1}
+9a1d19f4783968ebc00cd1848eb84e4efe7a8fc8 c431d9d111737dbb95793f990aaf3dae2fae9c35 safa EL-ALAMI <safaelalami971@gmail.com> 1743437959 +0200	reset: moving to HEAD@{1}
+c431d9d111737dbb95793f990aaf3dae2fae9c35 fba0c2a456e2617decffde4b3af03393c247a93e safa EL-ALAMI <safaelalami971@gmail.com> 1743452138 +0200	commit (merge): merge code safa et achraf
+fba0c2a456e2617decffde4b3af03393c247a93e 930e848900a6c108c39ac9420bb32d5898437f65 safa EL-ALAMI <safaelalami971@gmail.com> 1743598997 +0200	commit (merge): add success du test toeic dans la base de donne
+930e848900a6c108c39ac9420bb32d5898437f65 6450a14d017687e8e9c5bad3a99fdf7bb90b480e safa EL-ALAMI <safaelalami971@gmail.com> 1744148152 +0200	commit: latest changes on ghatering
+6450a14d017687e8e9c5bad3a99fdf7bb90b480e 9700887102e85e2ba62fa6aa83e5e6868ce1f8b9 safa EL-ALAMI <safaelalami971@gmail.com> 1744399031 +0200	pull origin ACHRAF_BRANCH: Fast-forward
+9700887102e85e2ba62fa6aa83e5e6868ce1f8b9 f72ea05efa6cbc88a41f3977d075d74fadbdaf97 safa EL-ALAMI <safaelalami971@gmail.com> 1744466346 +0200	commit (merge): merge du code achraf et chaima
+f72ea05efa6cbc88a41f3977d075d74fadbdaf97 101adda58daabca3461da9be84e2e4bd8bbf47cc safa EL-ALAMI <safaelalami971@gmail.com> 1745152136 +0200	pull origin version_final: Fast-forward
